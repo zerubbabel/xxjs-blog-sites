@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "readme.html",
+    "href": "readme.html",
+    "title": "pyodide blog",
+    "section": "",
+    "text": "‵‵` quarto preview ```"
+  },
+  {
+    "objectID": "readme.html#preview",
+    "href": "readme.html#preview",
+    "title": "pyodide blog",
+    "section": "",
+    "text": "‵‵` quarto preview ```"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Interactive Code",
+    "section": "",
+    "text": "This is a post with interactive code on a Quarto Blog through the quarto-pyodide extension. The configuration setup for the quarto-pyodide extension is taken care of in the _quarto.yml file to avoid needing to re-specify options multiple times.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "blog",
+    "section": "",
+    "text": "Post With Interactive Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nMar 12, 2024\n\n\nJames Balamuta\n\n\n\n\n\n\n\n\n\n\n\n\nPost Containing Slides with Interactive Python Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nFeb 19, 2024\n\n\nJames Balamuta\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "revealjs/index.html#welcome",
+    "href": "revealjs/index.html#welcome",
+    "title": "{quarto-pyodide} Demo RevealJS Document",
+    "section": "Welcome",
+    "text": "Welcome\nWelcome to a demo RevealJS presentation that uses the quarto-pyodide extension to generate interactive code cells with Quarto and Pyodide.\nNot the right template? Let’s go back to the documentation portal"
+  },
+  {
+    "objectID": "revealjs/index.html#pyodide-in-revealjs",
+    "href": "revealjs/index.html#pyodide-in-revealjs",
+    "title": "{quarto-pyodide} Demo RevealJS Document",
+    "section": "Pyodide in RevealJS",
+    "text": "Pyodide in RevealJS\nThis is a Pyodide-enabled code cell in a Quarto HTML document.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "revealjs/index.html#matplotlib-graphing-with-pyodide",
+    "href": "revealjs/index.html#matplotlib-graphing-with-pyodide",
+    "title": "{quarto-pyodide} Demo RevealJS Document",
+    "section": "matplotlib Graphing with Pyodide",
+    "text": "matplotlib Graphing with Pyodide\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "revealjs/index.html#quarto-pyodide-countdown",
+    "href": "revealjs/index.html#quarto-pyodide-countdown",
+    "title": "{quarto-pyodide} Demo RevealJS Document",
+    "section": "quarto-{pyodide + countdown}",
+    "text": "quarto-{pyodide + countdown}\nPair code cells with a countdown timer to allow for practice\n{{&lt; countdown 00:05 top=0 &gt;}}\nFill in the following function to say hi!\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "revealjs/index.html#keyboard-shortcuts",
+    "href": "revealjs/index.html#keyboard-shortcuts",
+    "title": "{quarto-pyodide} Demo RevealJS Document",
+    "section": "Keyboard Shortcuts",
+    "text": "Keyboard Shortcuts\n\nRun selected code using either:\n\nmacOS: ⌘ + ↩︎/Return\nWindows/Linux: Ctrl + ↩︎/Enter\n\nRun the entire code by clicking the “Run code” button or pressing Shift+↩︎.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "revealjs/index.html#fin",
+    "href": "revealjs/index.html#fin",
+    "title": "{quarto-pyodide} Demo RevealJS Document",
+    "section": "Fin",
+    "text": "Fin\nThanks for checking out the demo! Let’s head back to the documentation portal."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This blog is a demo showing xxjs"
+  },
+  {
+    "objectID": "posts/embed-slides/index.html",
+    "href": "posts/embed-slides/index.html",
+    "title": "Post Containing Slides with Interactive Python Code",
+    "section": "",
+    "text": "This is a post that contains slides with interactive code on a Quarto Blog through the quarto-pyodide extension. The configuration setup for the quarto-pyodide extension is taken care of in the _quarto.yml file to avoid needing to re-specify options multiple times."
+  },
+  {
+    "objectID": "posts/embed-slides/index.html#presentation",
+    "href": "posts/embed-slides/index.html#presentation",
+    "title": "Post Containing Slides with Interactive Python Code",
+    "section": "Presentation",
+    "text": "Presentation"
+  },
+  {
+    "objectID": "posts/embed-slides/index.html#embed-code",
+    "href": "posts/embed-slides/index.html#embed-code",
+    "title": "Post Containing Slides with Interactive Python Code",
+    "section": "Embed Code",
+    "text": "Embed Code\nPlace the following code inside of the Quarto Document:\n&lt;style&gt;\n.slide-deck {\n    border: 3px solid #dee2e6;\n    width: 100%;\n    height: 475px;\n}\n&lt;/style&gt;\n\n&lt;div&gt;\n```{=html}\n&lt;iframe class=\"slide-deck\" src=\"path/to/presentation/\"&gt;&lt;/iframe&gt;\n```\n&lt;/div&gt;"
+  }
+]
